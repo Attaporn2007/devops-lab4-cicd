@@ -1,4 +1,3 @@
-
 const STUDENT_CONFIG = {
   studentId: "68023605",
   studentName: "อรรถพร จันต๊ะ",
