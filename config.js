@@ -1,6 +1,6 @@
 const STUDENT_CONFIG = {
   studentId: "68023605",
-  studentName: "อรรถพร จันต๊ะ",
+  studentName: "นาย อรรถพร จันต๊ะ",
   backendApiUrl: "https://devops-teacher-api.onrender.com"
 };
 
